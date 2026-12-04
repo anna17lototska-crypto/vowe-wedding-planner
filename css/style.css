@@ -1,0 +1,2168 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #6e625d;
+    background: #ffffff;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+
+/* ==================== COLORS ==================== */
+
+:root {
+    --color-title: #2b2724;
+    --color-text: #6e625d;
+    --color-accent: #bf846f;
+    --color-accent-dark: #a66f5d;
+    --color-beige: #f5f0ea;
+    --color-soft: #f2dcd5;
+    --color-border: #e8d8d1;
+    --color-white: #ffffff;
+    --color-footer: #2c2522;
+
+    --container: 1248px;
+}
+
+
+/* ==================== BASE ==================== */
+
+.container {
+    width: 100%;
+    max-width: var(--container);
+    margin: 0 auto;
+
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 500;
+    color: var(--color-title);
+}
+
+h1 {
+    margin-bottom: 24px;
+    font-size: 56px;
+    line-height: 1.1;
+}
+
+h2 {
+    margin-bottom: 16px;
+    font-size: 44px;
+    line-height: 1.15;
+}
+
+h3 {
+    margin-bottom: 16px;
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--color-text);
+}
+
+.section-description {
+    max-width: 650px;
+    margin-bottom: 0;
+}
+
+
+/* ==================== BUTTONS ==================== */
+
+.button,
+.header__button {
+    display: inline-block;
+
+    padding: 16px 32px;
+
+    border-radius: 999px;
+
+    background: var(--color-accent);
+    color: var(--color-white);
+
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+
+    transition: background 0.2s ease;
+}
+
+.button:hover,
+.header__button:hover {
+    background: var(--color-accent-dark);
+}
+
+
+/* ==================== HEADER ==================== */
+
+.header {
+    max-width: 1248px;
+    margin: 0 auto;
+
+    padding: 16px 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 32px;
+
+    background: var(--color-white);
+}
+
+.logo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 700;
+
+    color: var(--color-title);
+}
+
+.nav__list {
+    display: flex;
+    align-items: center;
+
+    gap: 32px;
+}
+
+.nav span {
+    font-size: 15px;
+}
+
+.header__button {
+    padding: 14px 24px;
+}
+
+
+/* ==================== HERO ==================== */
+
+.hero {
+    min-height: 640px;
+
+    padding: 160px 0;
+
+    background: var(--color-beige);
+}
+
+.hero__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero h1 {
+    max-width: 600px;
+}
+
+.hero p {
+    max-width: 440px;
+
+    margin-bottom: 32px;
+
+    color: #ffffff;
+}
+
+
+/* ==================== PLANNING ==================== */
+
+.planning {
+    padding: 96px 0;
+}
+
+.planning__cards {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 24px;
+
+    margin-top: 48px;
+}
+
+.planning-card {
+    flex: 1 1 calc(33.333% - 16px);
+
+    min-width: 300px;
+    min-height: 200px;
+
+    padding: 32px;
+
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+
+    background: var(--color-white);
+}
+
+.planning-card p {
+    margin-bottom: 0;
+}
+
+
+/* ==================== INSPIRATION ==================== */
+
+.inspiration {
+    padding: 96px 0;
+
+    background: var(--color-beige);
+}
+
+.inspiration__cards {
+    display: flex;
+    flex-wrap: nowrap;
+
+    gap: 24px;
+
+    margin-top: 48px;
+    margin-bottom: 40px;
+}
+
+.inspiration-card {
+    flex: 0 0 282px;
+
+    height: 380px;
+
+    padding: 24px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    border-radius: 16px;
+
+    background: var(--color-soft);
+}
+
+.inspiration-card h3 {
+    margin-bottom: 8px;
+}
+
+.inspiration-card p {
+    margin-bottom: 0;
+}
+
+.inspiration__button {
+    display: block;
+
+    width: fit-content;
+
+    margin: 0 auto;
+}
+
+
+/* ==================== PACKAGES ==================== */
+
+.packages {
+    padding: 96px 0;
+}
+
+.packages__cards {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+
+    gap: 24px;
+
+    margin-top: 48px;
+}
+
+.package-card {
+    position: relative;
+
+    flex: 1;
+
+    min-height: 520px;
+
+    padding: 32px;
+
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid var(--color-border);
+    border-radius: 24px;
+
+    background: var(--color-white);
+}
+
+.package-card h3 {
+    margin-bottom: 0;
+}
+
+.package-card__price {
+    margin-top: auto;
+    margin-bottom: 24px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+
+    color: var(--color-title);
+}
+
+.package-card .button {
+    text-align: center;
+}
+
+.package-card__badge {
+    position: absolute;
+
+    top: -20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    margin: 0;
+
+    padding: 10px 24px;
+
+    border-radius: 999px;
+
+    background: var(--color-accent);
+    color: var(--color-white);
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+}
+
+
+/* ==================== HOW IT WORKS ==================== */
+
+.process {
+    padding: 96px 0;
+
+    background: var(--color-beige);
+}
+
+.process > .container {
+    text-align: center;
+}
+
+.process .section-description {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.process__steps {
+    display: flex;
+    flex-wrap: nowrap;
+
+    gap: 24px;
+
+    margin-top: 56px;
+}
+
+.process-step {
+    flex: 1;
+
+    padding: 24px;
+
+    text-align: center;
+}
+
+.process-step span {
+    display: block;
+
+    margin-bottom: 16px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+
+    color: var(--color-accent);
+}
+
+.process-step h3 {
+    font-size: 24px;
+}
+
+
+/* ==================== CONTACT ==================== */
+
+.contact {
+    padding: 96px 0;
+
+    background: #ffffff;
+}
+
+.contact__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 64px;
+}
+
+.contact__text {
+    flex: 1;
+}
+
+.contact__text h2,
+.contact__text p {
+    max-width: 480px;
+}
+
+.contact__box {
+    flex: 0 0 520px;
+
+    height: 560px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--color-border);
+    border-radius: 24px;
+}
+
+
+/* ==================== FOOTER ==================== */
+
+.footer {
+    padding: 64px 0 24px;
+
+    background: var(--color-footer);
+}
+
+.footer__inner {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 48px;
+}
+
+.footer p,
+.footer span,
+.footer address {
+    color: #f6eee9;
+}
+
+.footer__logo {
+    margin-bottom: 16px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+}
+
+.footer__nav ul {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+    font-style: normal;
+}
+
+.footer__bottom {
+    margin-top: 48px;
+
+    padding-top: 24px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer__bottom p {
+    margin-bottom: 0;
+
+    font-size: 13px;
+}
+
+
+/* ==================== RESPONSIVE BASE ==================== */
+
+html,
+body {
+    max-width: 100%;
+
+    overflow-x: hidden;
+}
+
+
+/* ==================== SMALL DESKTOP ==================== */
+
+@media (max-width: 1100px) {
+
+    .inspiration__cards {
+        flex-wrap: wrap;
+    }
+
+    .inspiration-card {
+        flex: 1 1 calc(50% - 12px);
+    }
+
+    .packages__cards {
+        flex-wrap: wrap;
+    }
+
+    .package-card {
+        flex: 1 1 calc(50% - 12px);
+    }
+
+    .process__steps {
+        flex-wrap: wrap;
+    }
+
+    .process-step {
+        flex: 1 1 calc(50% - 12px);
+    }
+}
+
+
+/* ==================== TABLET ==================== */
+
+@media (max-width: 900px) {
+
+    .header {
+        gap: 16px;
+    }
+
+    .nav__list {
+        gap: 16px;
+    }
+
+    .hero {
+        padding: 120px 0;
+    }
+
+    .planning__cards {
+        gap: 24px;
+    }
+
+    .planning-card {
+        flex: 1 1 calc(50% - 12px);
+
+        min-width: 0;
+    }
+
+    .inspiration-card {
+        flex: 1 1 calc(50% - 12px);
+    }
+
+    .package-card {
+        flex: 1 1 calc(50% - 12px);
+    }
+
+    .process-step {
+        flex: 1 1 calc(50% - 12px);
+    }
+
+    .contact__inner {
+        gap: 40px;
+    }
+
+    .contact__box {
+        flex: 1;
+
+        width: 100%;
+    }
+}
+
+
+/* ==================== HERO TABLET FIX ==================== */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        max-width: 400px;
+
+        font-size: 48px;
+        line-height: 1.05;
+    }
+
+    .hero p {
+        max-width: 360px;
+
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .media-video__content {
+        text-align: left;
+    }
+
+    .media-video h2 {
+        max-width: 400px;
+
+        font-size: 40px;
+        line-height: 1.1;
+    }
+
+    .media-video p {
+        max-width: 360px;
+
+        margin-left: 0;
+        margin-right: 0;
+
+        font-size: 17px;
+    }
+}
+
+
+/* ==================== MOBILE ==================== */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .hero {
+        min-height: auto;
+
+        padding: 80px 0;
+    }
+
+    .hero h1 {
+        max-width: 340px;
+
+        font-size: 38px;
+    }
+
+    .hero p {
+        max-width: 340px;
+
+        font-size: 16px;
+    }
+
+    .planning,
+    .inspiration,
+    .packages,
+    .process,
+    .contact {
+        padding: 64px 0;
+    }
+
+    .planning__cards {
+        flex-direction: column;
+    }
+
+    .planning-card {
+        width: 100%;
+
+        min-height: auto;
+    }
+
+    .inspiration__cards {
+        flex-direction: column;
+    }
+
+    .inspiration-card {
+        width: 100%;
+
+        flex: none;
+    }
+
+    .packages__cards {
+        flex-direction: column;
+    }
+
+    .package-card {
+        width: 100%;
+    }
+
+    .process__steps {
+        flex-direction: column;
+    }
+
+    .process-step {
+        width: 100%;
+    }
+
+    .contact__inner {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .contact__text {
+        width: 100%;
+    }
+
+    .contact__box {
+        width: 100%;
+
+        height: 420px;
+
+        flex: none;
+    }
+
+    .footer__inner {
+        flex-direction: column;
+    }
+
+    .media-video h2 {
+        max-width: 340px;
+
+        font-size: 32px;
+    }
+
+    .media-video p {
+        max-width: 340px;
+
+        font-size: 16px;
+    }
+}
+
+
+/* ==================== VERY SMALL MOBILE ==================== */
+
+@media (max-width: 360px) {
+
+    .package-card__badge {
+        top: -18px;
+
+        padding: 8px 18px;
+
+        font-size: 11px;
+
+        z-index: 2;
+    }
+
+    .package-card:nth-child(2) h3 {
+        margin-top: 48px;
+    }
+}
+
+
+/* ==================== BURGER BASE ==================== */
+
+.nav-toggle {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    margin: -1px;
+    padding: 0;
+
+    border: 0;
+
+    overflow: hidden;
+
+    clip-path: inset(50%);
+
+    white-space: nowrap;
+}
+
+.burger {
+    display: none;
+}
+
+
+/* ==================== MOBILE MENU ==================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        position: relative;
+
+        width: 100%;
+        max-width: none;
+
+        padding: 24px 28px;
+
+        background: var(--color-white);
+
+        z-index: 100;
+    }
+
+    .logo {
+        position: relative;
+
+        font-size: 34px;
+
+        z-index: 102;
+    }
+
+
+    /* BURGER */
+
+    .burger {
+        display: block;
+
+        position: relative;
+
+        width: 36px;
+        height: 28px;
+
+        cursor: pointer;
+
+        z-index: 102;
+    }
+
+    .burger span,
+    .burger::before,
+    .burger::after {
+        position: absolute;
+
+        left: 0;
+
+        width: 36px;
+        height: 3px;
+
+        background: var(--color-title);
+
+        border-radius: 2px;
+
+        transition:
+            transform 0.25s ease,
+            top 0.25s ease,
+            background 0.25s ease;
+    }
+
+    .burger span {
+        top: 12px;
+    }
+
+    .burger::before,
+    .burger::after {
+        content: "";
+    }
+
+    .burger::before {
+        top: 0;
+    }
+
+    .burger::after {
+        top: 24px;
+    }
+
+
+    /* MENU */
+
+    .nav {
+        display: block;
+
+        position: fixed;
+
+        top: 82px;
+        left: 0;
+        right: 0;
+        bottom: 300px;
+
+        width: 100%;
+
+        padding: 32px 32px 48px;
+
+        background: var(--color-beige);
+
+        visibility: hidden;
+        opacity: 0;
+
+        transform: translateY(-10px);
+
+        transition:
+            opacity 0.25s ease,
+            transform 0.25s ease,
+            visibility 0.25s ease;
+
+        overflow-y: auto;
+
+        z-index: 101;
+    }
+
+    .nav__list {
+        width: 100%;
+
+        min-height: calc(100vh - 170px);
+
+        padding: 16px 8px 48px;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: flex-start;
+        justify-content: space-evenly;
+
+        gap: 24px;
+    }
+
+    .nav__list li {
+        width: 100%;
+    }
+
+    .nav__list span {
+        display: block;
+
+        width: 100%;
+
+        font-size: 24px;
+        line-height: 1.3;
+
+        color: var(--color-title);
+    }
+
+
+    /* OPEN MENU */
+
+    .nav-toggle:checked ~ .nav {
+        visibility: visible;
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+
+    /* BURGER → X */
+
+    .nav-toggle:checked + .burger span {
+        background: transparent;
+    }
+
+    .nav-toggle:checked + .burger::before {
+        top: 12px;
+
+        transform: rotate(45deg);
+    }
+
+    .nav-toggle:checked + .burger::after {
+        top: 12px;
+
+        transform: rotate(-45deg);
+    }
+
+    .header__button {
+        display: none;
+    }
+}
+
+
+/* =========================================================
+   LAB 4 — MEDIA
+   ========================================================= */
+
+
+/* ==================== HERO IMAGE ==================== */
+
+.hero {
+    background-image: url("../img/hero-wedding.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* ==================== INSPIRATION IMAGES ==================== */
+
+.inspiration-card {
+    position: relative;
+
+    overflow: hidden;
+}
+
+.inspiration-card__image {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: 0;
+}
+
+.inspiration-card::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(43, 39, 36, 0.28);
+
+    z-index: 1;
+}
+
+.inspiration-card h3,
+.inspiration-card p {
+    position: relative;
+
+    z-index: 2;
+
+    color: var(--color-white);
+}
+
+
+/* ==================== BACKGROUND VIDEO ==================== */
+
+.media-video {
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 120px 0;
+
+    background:
+        url("../img/wedding-video-poster.webp")
+        center / cover no-repeat;
+}
+
+.media-video__file {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.media-video::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(43, 39, 36, 0.42);
+
+    z-index: 1;
+}
+
+.media-video__content {
+    position: relative;
+
+    z-index: 2;
+}
+
+.media-video h2,
+.media-video p {
+    color: var(--color-white);
+}
+
+
+/* ==================== REDUCED MOTION ==================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .media-video__file {
+        display: none;
+    }
+}
+
+
+/* ==================== HERO MOBILE FIX ==================== */
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 48px 0 72px;
+
+        background-position: 28% center;
+    }
+
+    .hero__inner {
+        align-items: flex-start;
+    }
+
+    .hero h1 {
+        max-width: 310px;
+
+        margin-bottom: 24px;
+
+        font-size: 38px;
+        line-height: 1.05;
+
+        color: var(--color-title);
+    }
+
+    .hero p {
+        max-width: 285px;
+
+        margin-bottom: 28px;
+
+        font-size: 16px;
+        line-height: 1.55;
+
+        color: #ffffff;
+    }
+
+    .hero .button {
+        padding: 16px 28px;
+
+        font-size: 15px;
+    }
+}
+
+
+/* =========================================================
+   LAB 5 — FORM
+   ========================================================= */
+
+.form {
+    width: 100%;
+    max-width: 520px;
+}
+
+.form__group,
+.form__choice-group {
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+}
+
+.form__legend {
+    margin-bottom: 24px;
+    padding: 0;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 28px;
+    font-weight: 500;
+
+    color: var(--color-title);
+}
+
+.form__label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: var(--color-title);
+}
+
+.form__field {
+    display: block;
+
+    width: 100%;
+
+    margin-bottom: 18px;
+
+    padding: 14px 16px;
+
+    font: inherit;
+
+    color: var(--color-title);
+
+    background: var(--color-white);
+
+    border: 1px solid var(--color-border);
+
+    border-radius: 14px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.form__field::placeholder {
+    color: #a39791;
+}
+
+
+/* FOCUS */
+
+.form__field:focus {
+    outline: none;
+
+    border-color: var(--color-accent);
+
+    box-shadow:
+        0 0 0 3px rgba(191, 132, 111, 0.16);
+}
+
+
+/* INVALID */
+
+.form__field:user-invalid {
+    border-color: #c55f5f;
+
+    background: #fff8f8;
+}
+
+
+/* TEXTAREA */
+
+.form__textarea {
+    min-height: 130px;
+
+    resize: vertical;
+}
+
+
+/* RADIO GROUP */
+
+.form__choice-group {
+    margin: 4px 0 18px;
+}
+
+.form__choice-group .form__label {
+    margin-bottom: 10px;
+}
+
+.form__choice {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-right: 20px;
+
+    font-size: 15px;
+
+    color: var(--color-text);
+
+    cursor: pointer;
+}
+
+.form__choice input,
+.form__agreement input {
+    width: 18px;
+    height: 18px;
+
+    margin: 0;
+
+    accent-color: var(--color-accent);
+}
+
+
+/* CHECKBOX */
+
+.form__agreement {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    margin: 6px 0 22px;
+
+    font-size: 14px;
+    line-height: 1.45;
+
+    color: var(--color-text);
+
+    cursor: pointer;
+}
+
+
+/* SUBMIT BUTTON */
+
+.form__submit {
+    width: 100%;
+
+    padding: 16px 24px;
+
+    border: 0;
+    border-radius: 999px;
+
+    font: inherit;
+
+    font-weight: 700;
+    letter-spacing: 0.03em;
+
+    color: var(--color-white);
+
+    background: var(--color-accent);
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.form__submit:hover {
+    background: var(--color-accent-dark);
+}
+
+.form__submit:focus-visible {
+    outline: 3px solid rgba(191, 132, 111, 0.28);
+
+    outline-offset: 3px;
+}
+
+
+/* FORM CONTAINER */
+
+.contact__box {
+    height: auto;
+
+    min-height: 560px;
+
+    padding: 32px;
+}
+
+
+/* =========================================================
+   LAB 5 — TABLE
+   ========================================================= */
+
+.services-table-section {
+    padding: 96px 0;
+
+    background: var(--color-beige);
+}
+
+.services-table-section .section-description {
+    margin-bottom: 40px;
+}
+
+.table-wrap {
+    width: 100%;
+
+    overflow-x: auto;
+
+    -webkit-overflow-scrolling: touch;
+
+    border: 1px solid var(--color-border);
+
+    border-radius: 16px;
+
+    background: var(--color-white);
+}
+
+.price-table {
+    width: 100%;
+
+    min-width: 620px;
+
+    border-collapse: collapse;
+
+    font-size: 15px;
+
+    color: var(--color-text);
+}
+
+
+/* TABLE CAPTION */
+
+.price-table caption {
+    caption-side: bottom;
+
+    padding: 14px 18px;
+
+    font-size: 13px;
+
+    text-align: left;
+
+    color: #8a7d77;
+}
+
+
+/* CELLS */
+
+.price-table th,
+.price-table td {
+    padding: 16px 18px;
+
+    border-bottom:
+        1px solid var(--color-border);
+
+    text-align: left;
+
+    vertical-align: middle;
+}
+
+
+/* TABLE HEADER */
+
+.price-table thead th {
+    color: var(--color-white);
+
+    background: var(--color-footer);
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+
+/* ROW HEADINGS */
+
+.price-table tbody th {
+    font-weight: 600;
+
+    color: var(--color-title);
+}
+
+
+/* EVEN ROW */
+
+.price-table tbody tr:nth-child(even) {
+    background: #fbf8f5;
+}
+
+
+/* LAST ROW */
+
+.price-table tbody tr:last-child th,
+.price-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+
+/* =========================================================
+   LAB 5 — TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .contact__inner {
+        align-items: flex-start;
+    }
+
+    .contact__box {
+        padding: 28px;
+    }
+
+    .services-table-section {
+        padding: 72px 0;
+    }
+}
+
+
+/* =========================================================
+   LAB 5 — MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .contact__box {
+        height: auto;
+
+        min-height: 0;
+
+        padding: 24px 18px;
+    }
+
+    .form {
+        max-width: none;
+    }
+
+    .form__legend {
+        font-size: 24px;
+    }
+
+    .form__field {
+        padding: 13px 14px;
+
+        font-size: 16px;
+    }
+
+    .form__choice {
+        display: flex;
+
+        width: fit-content;
+
+        margin: 0 0 10px;
+    }
+
+    .form__agreement {
+        font-size: 13px;
+    }
+
+    .services-table-section {
+        padding: 64px 0;
+    }
+
+    .services-table-section .section-description {
+        margin-bottom: 28px;
+    }
+
+    .table-wrap {
+        border-radius: 14px;
+    }
+
+    .price-table {
+        min-width: 560px;
+
+        font-size: 14px;
+    }
+
+    .price-table th,
+    .price-table td {
+        padding: 14px 16px;
+    }
+}
+
+/* =========================================================
+   LAB 6 — UI COMPONENTS + PRICING
+   ========================================================= */
+
+
+/* ==================== SYSTEM VARIABLES ==================== */
+
+:root {
+    --sp-1: 8px;
+    --sp-2: 16px;
+    --sp-3: 24px;
+    --sp-4: 32px;
+    --sp-5: 48px;
+
+    --r-sm: 10px;
+    --r-md: 16px;
+    --r-pill: 999px;
+
+    --shadow:
+        0 2px 6px rgba(43, 39, 36, 0.06),
+        0 18px 40px rgba(43, 39, 36, 0.10);
+}
+
+
+/* ==================== CARD COMPONENT ==================== */
+
+.card {
+    display: flex;
+    flex-direction: column;
+
+    padding: var(--sp-4);
+
+    background: var(--color-white);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--r-md);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: var(--shadow);
+
+    border-color: var(--color-accent);
+}
+
+
+/* ==================== BUTTON COMPONENT ==================== */
+
+.btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+
+    padding: 14px 24px;
+
+    border: 2px solid transparent;
+    border-radius: var(--r-pill);
+
+    font: inherit;
+    font-weight: 700;
+    line-height: 1;
+
+    text-align: center;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* PRIMARY BUTTON */
+
+.btn--primary {
+    background: var(--color-accent);
+
+    color: var(--color-white);
+
+    border-color: var(--color-accent);
+}
+
+.btn--primary:hover {
+    background: var(--color-accent-dark);
+
+    border-color: var(--color-accent-dark);
+}
+
+
+/* GHOST BUTTON */
+
+.btn--ghost {
+    background: transparent;
+
+    color: var(--color-title);
+
+    border-color: var(--color-border);
+}
+
+.btn--ghost:hover {
+    color: var(--color-white);
+
+    background: var(--color-accent);
+
+    border-color: var(--color-accent);
+}
+
+
+/* KEYBOARD FOCUS */
+
+.btn:focus-visible {
+    outline: 3px solid var(--color-accent);
+
+    outline-offset: 3px;
+}
+
+
+/* CLICK */
+
+.btn:active {
+    transform: translateY(0);
+}
+
+
+/* DISABLED */
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* ==================== PRICING GRID ==================== */
+
+.pricing__grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+
+    gap: var(--sp-3);
+}
+
+
+/* ==================== PLAN COMPONENT ==================== */
+
+.plan {
+    position: relative;
+
+    flex: 1 1 calc(33.333% - 16px);
+
+    min-width: 0;
+    min-height: 560px;
+}
+
+.plan:hover {
+    background: #fffaf7;
+}
+
+
+/* TITLE */
+
+.plan__name {
+    margin-bottom: var(--sp-2);
+}
+
+
+/* DESCRIPTION */
+
+.plan__text {
+    margin-bottom: var(--sp-3);
+
+    color: var(--color-text);
+}
+
+
+/* LIST */
+
+.plan__list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin-bottom: var(--sp-4);
+}
+
+.plan__list li {
+    position: relative;
+
+    padding-left: 28px;
+
+    font-size: 16px;
+    line-height: 1.45;
+
+    color: var(--color-text);
+}
+
+
+/* CHECKMARK */
+
+.plan__list li::before {
+    content: "✓";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 20px;
+    height: 20px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: var(--color-soft);
+
+    color: var(--color-accent-dark);
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* PRICE */
+
+.plan__price {
+    margin-bottom: var(--sp-3);
+
+    font-size: 36px;
+    line-height: 1;
+
+    color: var(--color-title);
+}
+
+.plan__price span {
+    margin-right: 6px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+
+    color: var(--color-accent);
+}
+
+
+/* BUTTON AT THE BOTTOM */
+
+.plan__btn {
+    width: 100%;
+
+    margin-top: auto;
+}
+
+
+/* ==================== FEATURED PLAN ==================== */
+
+.plan--featured {
+    background: #fff8f5;
+
+    border: 2px solid var(--color-accent);
+}
+
+.plan--featured:hover {
+    background: #fff3ee;
+
+    border-color: var(--color-accent-dark);
+}
+
+
+/* MOST POPULAR */
+
+.plan__badge {
+    top: -18px;
+
+    padding: 9px 22px;
+
+    border-radius: var(--r-pill);
+
+    white-space: nowrap;
+}
+
+
+/* ==================== TABLET ==================== */
+
+@media (max-width: 1100px) {
+
+    .plan {
+        flex: 1 1 calc(50% - 12px);
+    }
+
+}
+
+
+/* ==================== SMALL TABLET / PHONE ==================== */
+
+@media (max-width: 900px) {
+
+    .pricing__grid {
+        flex-direction: column;
+    }
+
+    .plan {
+        flex: 1 1 100%;
+
+        width: 100%;
+        min-height: auto;
+    }
+
+    /* Popular plan goes first */
+    .plan--featured {
+        order: -1;
+    }
+
+}
+
+
+/* ==================== PHONE ==================== */
+
+@media (max-width: 600px) {
+
+    .card {
+        padding: var(--sp-3);
+    }
+
+    .plan__price {
+        font-size: 32px;
+    }
+
+    .plan__list li {
+        font-size: 15px;
+    }
+
+    .plan__badge {
+        top: -16px;
+
+        padding: 8px 18px;
+
+        font-size: 11px;
+    }
+
+}
+
+
+/* ==================== REDUCED MOTION ==================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .card,
+    .btn {
+        transition: none;
+    }
+
+    .card:hover,
+    .btn:hover,
+    .btn:active {
+        transform: none;
+    }
+
+}
+
+/* =========================================================
+   LAB 7 — CSS ANIMATIONS AND EFFECTS
+   ========================================================= */
+
+
+/* =========================================================
+   1. SMOOTH TRANSITIONS
+   ========================================================= */
+
+
+/* Кнопки плавно змінюють стан */
+
+.button,
+.header__button,
+.btn,
+.form__submit {
+    transition:
+        background-color 0.22s ease,
+        color 0.22s ease,
+        border-color 0.22s ease,
+        transform 0.22s ease,
+        box-shadow 0.22s ease;
+}
+
+
+/* Підняття кнопки при наведенні */
+
+.button:hover,
+.header__button:hover,
+.btn:hover,
+.form__submit:hover {
+    transform: translateY(-2px);
+}
+
+
+/* Повернення кнопки при натисканні */
+
+.button:active,
+.header__button:active,
+.btn:active,
+.form__submit:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   2. CARD TRANSITIONS
+   ========================================================= */
+
+
+/* Плавний рух карток */
+
+.planning-card,
+.inspiration-card,
+.plan {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease,
+        background-color 0.25s ease;
+}
+
+
+/* Наведення на звичайні картки */
+
+.planning-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 28px rgba(43, 39, 36, 0.10);
+
+    border-color: var(--color-accent);
+}
+
+
+/* =========================================================
+   3. TRANSFORM — IMAGE SCALE
+   ========================================================= */
+
+
+/* Фото всередині Inspiration плавно збільшується */
+
+.inspiration-card__image {
+    transition: transform 0.30s ease;
+}
+
+
+/* Збільшення фото при наведенні */
+
+.inspiration-card:hover .inspiration-card__image {
+    transform: scale(1.06);
+}
+
+
+/* Сама картка також трохи піднімається */
+
+.inspiration-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 30px rgba(43, 39, 36, 0.12);
+}
+
+
+/* =========================================================
+   4. OWN ANIMATION WITH @KEYFRAMES
+   ========================================================= */
+
+
+/* Власна анімація появи елемента */
+
+@keyframes fade-up {
+
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Заголовок Hero з'являється першим */
+
+.hero h1 {
+    animation:
+        fade-up 0.60s ease-out both;
+}
+
+
+/* Текст з'являється трохи пізніше */
+
+.hero p {
+    animation:
+        fade-up 0.60s ease-out 0.15s both;
+}
+
+
+/* Кнопка з'являється останньою */
+
+.hero .button {
+    animation:
+        fade-up 0.60s ease-out 0.30s both;
+}
+
+
+/* =========================================================
+   5. FEATURED PACKAGE EFFECT
+   ========================================================= */
+
+
+/* Популярний пакет плавно реагує на наведення */
+
+.plan--featured:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 14px 34px rgba(43, 39, 36, 0.13);
+
+    border-color: var(--color-accent-dark);
+}
+
+
+/* =========================================================
+   6. TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    /*
+       На планшеті анімації залишаються,
+       але рух робимо мінімальним.
+    */
+
+    .planning-card:hover,
+    .inspiration-card:hover,
+    .plan:hover,
+    .plan--featured:hover {
+        transform: translateY(-2px);
+    }
+
+}
+
+
+/* =========================================================
+   7. PHONE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    /*
+       На телефоні картки не повинні сильно рухатися,
+       щоб інтерфейс залишався стабільним.
+    */
+
+    .planning-card:hover,
+    .inspiration-card:hover,
+    .plan:hover,
+    .plan--featured:hover {
+        transform: none;
+    }
+
+
+    /*
+       Фото збільшується зовсім трохи,
+       щоб не створювати різких ефектів.
+    */
+
+    .inspiration-card:hover .inspiration-card__image {
+        transform: scale(1.03);
+    }
+
+}
+
+
+/* =========================================================
+   8. PREFERS REDUCED MOTION
+   ========================================================= */
+
+
+/*
+   Якщо користувач вимкнув або зменшив анімації
+   в налаштуваннях системи, рух практично вимикається.
+*/
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+    }
+
+}
